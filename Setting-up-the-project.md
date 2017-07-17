@@ -1,3 +1,7 @@
+/*
+**OUTDATED**
+*/
+
 This is an Eclipse plug-in.
 The following manual describes how to set up and run the project under Eclipse IDE. 
 
